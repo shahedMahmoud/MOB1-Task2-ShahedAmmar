@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+    <!-- خلفية متدرجة لمساق أمن المعلومات -->
+    <path android:pathData="M0,0h320v240h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="320"
+                android:endY="240"
+                android:type="linear">
+                <item android:color="#1E1B4B" android:offset="0.0" />
+                <item android:color="#065F46" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- حلقات رادار حماية -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#266EE7B7"
+        android:strokeWidth="2.5"
+        android:pathData="M160,120m-86,0a86,86 0,1 1,172 0a86,86 0,1 1,-172 0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#406EE7B7"
+        android:strokeWidth="2"
+        android:pathData="M160,120m-62,0a62,62 0,1 1,124 0a62,62 0,1 1,-124 0" />
+    <!-- درع الحماية المركزي -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M160,54 L208,74 L208,118 C208,150 187,174 160,186 C133,174 112,150 112,118 L112,74 Z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M160,64 L198,80 L198,117 C198,144 181,164 160,175 L160,64 Z" />
+    <!-- قفل داخل الدرع -->
+    <path
+        android:fillColor="#ECFDF5"
+        android:pathData="M144,116 h32 a5,5 0 0,1 5,5 v22 a5,5 0 0,1 -5,5 h-32 a5,5 0 0,1 -5,-5 v-22 a5,5 0 0,1 5,-5 z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#ECFDF5"
+        android:strokeWidth="6"
+        android:pathData="M149,116 v-10 a11,11 0 0,1 22,0 v10" />
+    <path
+        android:fillColor="#065F46"
+        android:pathData="M160,128m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>

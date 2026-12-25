@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    android:orientation="vertical">
+
+    <!-- شريط علوي بسيط لعنوان التطبيق -->
+    <LinearLayout
+        android:id="@+id/header_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_header"
+        android:gravity="center"
+        android:minHeight="64dp"
+        android:paddingStart="24dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:id="@+id/text_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/text_on_header"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- المحتوى الرئيسي داخل ScrollView لضمان ظهوره بشكل جيد على جميع الشاشات -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/content_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingStart="24dp"
+            android:paddingTop="32dp"
+            android:paddingEnd="24dp"
+            android:paddingBottom="32dp">
+
+            <!-- شارة نصية بسيطة توضح رقم المرحلة أو عدد الضغطات المتبقية -->
+            <TextView
+                android:id="@+id/text_badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_stage_badge"
+                android:paddingStart="18dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="18dp"
+                android:paddingBottom="8dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <!-- الصورة التفاعلية الوحيدة في التطبيق (التفاعل بالضغط عليها فقط) -->
+            <ImageView
+                android:id="@+id/image_lemon"
+                android:layout_width="260dp"
+                android:layout_height="260dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="28dp"
+                android:background="@drawable/bg_lemon_image"
+                android:clickable="true"
+                android:contentDescription="@string/desc_lemon_tree"
+                android:focusable="true"
+                android:foreground="@drawable/fg_lemon_border_ripple"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lemon_tree" />
+
+            <!-- نص إرشادي بسيط يتغير حسب المرحلة الحالية -->
+            <TextView
+                android:id="@+id/text_action"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/step_pick"
+                android:textColor="@color/text_primary"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

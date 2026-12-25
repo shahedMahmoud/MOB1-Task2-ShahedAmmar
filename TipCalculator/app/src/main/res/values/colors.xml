@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ألوان الوضع المضيء (Light Mode) -->
+<resources>
+    <!-- الخلفية والأسطح -->
+    <color name="color_background">#F3F7F6</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_variant">#EBF2F0</color>
+
+    <!-- اللون الأساسي والثانوي -->
+    <color name="color_primary">#0F766E</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_primary_container">#CCFBF1</color>
+    <color name="color_on_primary_container">#0A4D48</color>
+    <color name="color_accent">#D97706</color>
+
+    <!-- ألوان النصوص -->
+    <color name="color_text_primary">#0F172A</color>
+    <color name="color_text_secondary">#475569</color>
+    <color name="color_text_hint">#7C8B99</color>
+
+    <!-- الحدود والفواصل -->
+    <color name="color_outline">#CBD5E1</color>
+    <color name="color_divider">#E2E8F0</color>
+
+    <!-- ألوان بطاقة النتيجة الرئيسية -->
+    <color name="color_result_bg">#0F766E</color>
+    <color name="color_result_bg_end">#0D5C56</color>
+    <color name="color_result_text">#FFFFFF</color>
+    <color name="color_result_label">#CCFBF1</color>
+    <color name="color_result_badge_bg">#28FFFFFF</color>
+    <color name="color_result_divider">#38FFFFFF</color>
+
+    <!-- ألوان المفتاح (SwitchMaterial) -->
+    <color name="color_switch_thumb_active">#FFFFFF</color>
+    <color name="color_switch_track_active">#0F766E</color>
+    <color name="color_switch_thumb_inactive">#FFFFFF</color>
+    <color name="color_switch_track_inactive">#CBD5E1</color>
+</resources>

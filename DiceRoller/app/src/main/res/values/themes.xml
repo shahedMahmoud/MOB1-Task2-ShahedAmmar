@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ثيم الوضع المضيء (Light Mode) باستخدام ثيم النظام الأساسي بدون مكتبات خارجية -->
+    <style name="Theme.DiceRoller" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- خلفية النافذة الأساسية -->
+        <item name="android:windowBackground">@color/screen_background</item>
+        <item name="android:colorBackground">@color/screen_background</item>
+        <!-- أيقونات شريط الحالة داكنة لتناسب الخلفية الفاتحة -->
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- لون أساسي للنظام (التركيز والتفاعل) -->
+        <item name="android:colorAccent">@color/button_background</item>
+    </style>
+</resources>

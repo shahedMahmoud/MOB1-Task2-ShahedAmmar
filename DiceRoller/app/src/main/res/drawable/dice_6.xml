@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- وجه النرد رقم 6 (يتغير لونه تلقائياً بين الوضع المضيء والمظلم) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- ظل خفيف أسفل النرد -->
+    <path
+        android:fillColor="@color/dice_shadow"
+        android:pathData="M 30,13 H 90 A 20,20 0 0,1 110,33 V 93 A 20,20 0 0,1 90,113 H 30 A 20,20 0 0,1 10,93 V 33 A 20,20 0 0,1 30,13 Z" />
+
+    <!-- جسم النرد الرئيسي بإطار واضح -->
+    <path
+        android:fillColor="@color/dice_surface"
+        android:strokeWidth="3"
+        android:strokeColor="@color/dice_border"
+        android:pathData="M 30,8 H 90 A 20,20 0 0,1 110,28 V 88 A 20,20 0 0,1 90,108 H 30 A 20,20 0 0,1 10,88 V 28 A 20,20 0 0,1 30,8 Z" />
+
+    <!-- العمود الأيسر (3 نقاط) -->
+    <path
+        android:fillColor="@color/dice_pip"
+        android:pathData="M 36,25.5 A 8.5,8.5 0 1,1 36,42.5 A 8.5,8.5 0 1,1 36,25.5 Z" />
+    <path
+        android:fillColor="@color/dice_pip"
+        android:pathData="M 36,49.5 A 8.5,8.5 0 1,1 36,66.5 A 8.5,8.5 0 1,1 36,49.5 Z" />
+    <path
+        android:fillColor="@color/dice_pip"
+        android:pathData="M 36,73.5 A 8.5,8.5 0 1,1 36,90.5 A 8.5,8.5 0 1,1 36,73.5 Z" />
+
+    <!-- العمود الأيمن (3 نقاط) -->
+    <path
+        android:fillColor="@color/dice_pip"
+        android:pathData="M 84,25.5 A 8.5,8.5 0 1,1 84,42.5 A 8.5,8.5 0 1,1 84,25.5 Z" />
+    <path
+        android:fillColor="@color/dice_pip"
+        android:pathData="M 84,49.5 A 8.5,8.5 0 1,1 84,66.5 A 8.5,8.5 0 1,1 84,49.5 Z" />
+    <path
+        android:fillColor="@color/dice_pip"
+        android:pathData="M 84,73.5 A 8.5,8.5 0 1,1 84,90.5 A 8.5,8.5 0 1,1 84,73.5 Z" />
+</vector>

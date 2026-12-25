@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Tip Calculator</string>
+    <string name="header_title">حاسبة الإكرامية</string>
+    <string name="header_subtitle">احسب الإكرامية فورياً وبكل دقة</string>
+
+    <string name="label_bill_amount">قيمة الفاتورة</string>
+    <string name="hint_bill_amount">أدخل المبلغ مثل 125.50</string>
+    <string name="currency_symbol">$</string>
+
+    <string name="label_tip_percent">نسبة الإكرامية (%)</string>
+    <string name="hint_tip_percent">مثال: 15</string>
+    <string name="percent_symbol">%</string>
+    <string name="quick_percent_label">نسب سريعة</string>
+
+    <string name="preset_10">10%</string>
+    <string name="preset_15">15%</string>
+    <string name="preset_18">18%</string>
+    <string name="preset_20">20%</string>
+
+    <string name="label_round_up">تقريب لأعلى رقم صحيح</string>
+    <string name="desc_round_up">استخدام Math.ceil لرفع قيمة الإكرامية لأعلى عدد صحيح</string>
+
+    <string name="label_tip_result">قيمة الإكرامية</string>
+    <string name="label_total_bill">المجموع الكلي مع الإكرامية</string>
+    <string name="badge_exact">قيمة دقيقة</string>
+    <string name="badge_rounded_up">تم التقريب للأعلى</string>
+    <string name="default_money">$0.00</string>
+    <string name="formula_empty">أدخل قيمة الفاتورة ونسبة الإكرامية للبدء</string>
+
+    <string name="cd_toggle_theme">تبديل الوضع المضيء والمظلم</string>
+    <string name="cd_clear_fields">مسح الحقول وإعادة التعيين</string>
+    <string name="cd_bill_icon">أيقونة الفاتورة</string>
+    <string name="cd_percent_icon">أيقونة النسبة المئوية</string>
+    <string name="cd_round_up_icon">أيقونة التقريب للأعلى</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ملف الألوان للوضع المضيء (Light Mode)
+    عندما يكون الهاتف في الوضع المضيء، يقرأ النظام جميع الألوان من هذا الملف.
+    ملاحظة: يجب استخدام نفس أسماء الألوان في ملف values-night/colors.xml
+    لكي يتم تبديل الألوان تلقائياً دون أي تغيير في كود XML أو Java.
+-->
+<resources>
+    <!-- ألوان الخلفية والبطاقات -->
+    <color name="bg_screen">#F4F7FC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="stroke_card">#E2E8F0</color>
+
+    <!-- الألوان الأساسية للتطبيق -->
+    <color name="color_primary">#1D4ED8</color>
+    <color name="color_primary_variant">#1E40AF</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_accent">#0D9488</color>
+
+    <!-- ألوان النصوص -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#64748B</color>
+
+    <!-- ألوان الأيقونات والشارات الصغيرة -->
+    <color name="icon_tint">#1D4ED8</color>
+    <color name="badge_bg">#E0EAFF</color>
+    <color name="badge_text">#1E40AF</color>
+    <color name="toggle_button_bg">#E8EEF9</color>
+    <color name="toggle_icon_tint">#1E293B</color>
+
+    <!-- لون الفواصل -->
+    <color name="divider_color">#E2E8F0</color>
+
+    <!-- ألوان أساسية مساعدة -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

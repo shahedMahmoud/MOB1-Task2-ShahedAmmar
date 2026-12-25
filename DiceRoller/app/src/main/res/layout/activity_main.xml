@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- التخطيط الرئيسي لتطبيق Dice Roller: يرتب العناصر عمودياً في منتصف الشاشة -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- عنوان التطبيق -->
+    <TextView
+        android:id="@+id/title_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/title_dice_roller"
+        android:textColor="@color/title_text"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <!-- نص إرشادي بسيط -->
+    <TextView
+        android:id="@+id/subtitle_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/subtitle_tap_to_roll"
+        android:textColor="@color/subtitle_text"
+        android:textSize="15sp" />
+
+    <!-- صورة النرد في المنتصف -->
+    <ImageView
+        android:id="@+id/dice_image"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="40dp"
+        android:contentDescription="@string/title_dice_roller"
+        android:scaleType="fitCenter"
+        android:src="@drawable/dice_1" />
+
+    <!-- شارة صغيرة تعرض نتيجة الرمي الحالية -->
+    <TextView
+        android:id="@+id/result_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_result_badge"
+        android:fontFamily="sans-serif-medium"
+        android:paddingStart="20dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="8dp"
+        android:text="@string/result_initial"
+        android:textColor="@color/result_badge_text"
+        android:textSize="16sp" />
+
+    <!-- زر رمي النرد (ارتفاع 56dp لضمان سهولة اللمس) -->
+    <Button
+        android:id="@+id/roll_button"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:background="@drawable/bg_roll_button"
+        android:elevation="4dp"
+        android:fontFamily="sans-serif-medium"
+        android:minHeight="56dp"
+        android:text="@string/button_roll"
+        android:textAllCaps="false"
+        android:textColor="@color/button_text"
+        android:textSize="18sp" />
+
+</LinearLayout>

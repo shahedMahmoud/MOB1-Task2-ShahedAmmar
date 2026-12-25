@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- اسم التطبيق الظاهر تحت الأيقونة -->
+    <string name="app_name">Dice Roller</string>
+    <!-- عنوان الشاشة الرئيسية -->
+    <string name="title_dice_roller">Dice Roller</string>
+    <!-- وصف فرعي بسيط تحت العنوان -->
+    <string name="subtitle_tap_to_roll">Tap the button to roll the die</string>
+    <!-- نص النتيجة قبل وبعد الرمي -->
+    <string name="result_initial">Ready to roll</string>
+    <string name="result_rolled">You rolled: %1$d</string>
+    <!-- نص زر الرمي -->
+    <string name="button_roll">Roll Dice</string>
+    <!-- وصف صورة النرد لقارئ الشاشة (Accessibility) -->
+    <string name="dice_image_description">Dice showing %1$d</string>
+</resources>

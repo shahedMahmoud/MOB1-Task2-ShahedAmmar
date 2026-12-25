@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ألوان الوضع المضيء (Light Mode) -->
+<resources>
+    <!-- خلفية الشاشة الدافئة (لون لوح اللعب الفاتح) -->
+    <color name="screen_background">#F4F1EA</color>
+
+    <!-- ألوان النرد: جسم أبيض واضح بإطار دافئ ونقاط داكنة -->
+    <color name="dice_surface">#FFFFFF</color>
+    <color name="dice_border">#CFC7B8</color>
+    <color name="dice_shadow">#1A1E2430</color>
+    <color name="dice_pip">#1E2430</color>
+    <color name="dice_pip_accent">#C93B2B</color>
+
+    <!-- ألوان الزر الرئيسي -->
+    <color name="button_background">#C93B2B</color>
+    <color name="button_ripple">#40FFFFFF</color>
+    <color name="button_text">#FFFFFF</color>
+
+    <!-- ألوان النصوص والعناصر الثانوية -->
+    <color name="title_text">#1E2430</color>
+    <color name="subtitle_text">#5A6270</color>
+    <color name="result_badge_background">#E8E1D4</color>
+    <color name="result_badge_text">#1E2430</color>
+</resources>

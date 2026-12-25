@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- وجه النرد رقم 1 (يتغير لونه تلقائياً بين الوضع المضيء والمظلم) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- ظل خفيف أسفل النرد -->
+    <path
+        android:fillColor="@color/dice_shadow"
+        android:pathData="M 30,13 H 90 A 20,20 0 0,1 110,33 V 93 A 20,20 0 0,1 90,113 H 30 A 20,20 0 0,1 10,93 V 33 A 20,20 0 0,1 30,13 Z" />
+
+    <!-- جسم النرد الرئيسي بإطار واضح -->
+    <path
+        android:fillColor="@color/dice_surface"
+        android:strokeWidth="3"
+        android:strokeColor="@color/dice_border"
+        android:pathData="M 30,8 H 90 A 20,20 0 0,1 110,28 V 88 A 20,20 0 0,1 90,108 H 30 A 20,20 0 0,1 10,88 V 28 A 20,20 0 0,1 30,8 Z" />
+
+    <!-- النقطة الوسطى المميزة للرقم 1 -->
+    <path
+        android:fillColor="@color/dice_pip_accent"
+        android:pathData="M 60,47 A 11,11 0 1,1 60,69 A 11,11 0 1,1 60,47 Z" />
+</vector>

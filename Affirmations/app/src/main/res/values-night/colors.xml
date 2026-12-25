@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ألوان الوضع المظلم (Dark Mode) - يتم تحميلها تلقائياً عند تفعيل الوضع الليلي -->
+<resources>
+    <color name="color_primary">#8FC3AE</color>
+    <color name="color_on_primary">#10291F</color>
+    <color name="color_secondary">#E6A378</color>
+    <color name="color_accent_surface">#24352E</color>
+
+    <!-- الخلفية والبطاقات -->
+    <color name="bg_screen">#121614</color>
+    <color name="card_bg">#1D2420</color>
+    <color name="card_stroke">#2F3A34</color>
+    <color name="card_ripple">#2E8FC3AE</color>
+    <color name="header_surface">#121614</color>
+    <color name="toggle_button_bg">#232C27</color>
+
+    <!-- ألوان النصوص -->
+    <color name="text_primary">#F2EFE9</color>
+    <color name="text_secondary">#AEBAB3</color>
+    <color name="text_accent">#8FC3AE</color>
+</resources>

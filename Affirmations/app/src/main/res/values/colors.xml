@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ألوان الوضع المضيء (Light Mode) لتطبيق Affirmations App -->
+<resources>
+    <color name="color_primary">#2D5A4A</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_secondary">#C27245</color>
+    <color name="color_accent_surface">#E4EFEA</color>
+
+    <!-- الخلفية والبطاقات -->
+    <color name="bg_screen">#F7F4EE</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E5DDD0</color>
+    <color name="card_ripple">#1F2D5A4A</color>
+    <color name="header_surface">#F7F4EE</color>
+    <color name="toggle_button_bg">#EDE7DC</color>
+
+    <!-- ألوان النصوص -->
+    <color name="text_primary">#1F2421</color>
+    <color name="text_secondary">#5C655F</color>
+    <color name="text_accent">#2D5A4A</color>
+</resources>

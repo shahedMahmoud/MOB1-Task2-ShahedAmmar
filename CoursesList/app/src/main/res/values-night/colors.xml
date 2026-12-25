@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ملف الألوان للوضع المظلم (Dark Mode)
+    عندما يتحول الهاتف أو التطبيق إلى الوضع المظلم، يقوم أندرويد تلقائياً
+    باستبدال قيم الألوان من values/colors.xml بالقيم الموجودة هنا لأن لها نفس الأسماء.
+-->
+<resources>
+    <!-- ألوان الخلفية والبطاقات في الوضع المظلم -->
+    <color name="bg_screen">#0B1220</color>
+    <color name="bg_card">#162033</color>
+    <color name="stroke_card">#27354F</color>
+
+    <!-- الألوان الأساسية في الوضع المظلم (أفتح قليلاً لضمان وضوح التباين) -->
+    <color name="color_primary">#60A5FA</color>
+    <color name="color_primary_variant">#3B82F6</color>
+    <color name="color_on_primary">#0B1220</color>
+    <color name="color_accent">#2DD4BF</color>
+
+    <!-- ألوان النصوص في الوضع المظلم -->
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <!-- ألوان الأيقونات والشارات الصغيرة في الوضع المظلم -->
+    <color name="icon_tint">#60A5FA</color>
+    <color name="badge_bg">#1E3254</color>
+    <color name="badge_text">#93C5FD</color>
+    <color name="toggle_button_bg">#1E2B42</color>
+    <color name="toggle_icon_tint">#FBBF24</color>
+
+    <!-- لون الفواصل في الوضع المظلم -->
+    <color name="divider_color">#27354F</color>
+
+    <!-- ألوان أساسية مساعدة -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

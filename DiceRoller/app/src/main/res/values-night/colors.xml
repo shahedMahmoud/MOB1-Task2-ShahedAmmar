@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ألوان الوضع المظلم (Dark Mode) - يختارها أندرويد تلقائياً -->
+<resources>
+    <!-- خلفية الشاشة الداكنة (كحلي-رمادي مريح للعين) -->
+    <color name="screen_background">#141820</color>
+
+    <!-- ألوان النرد: جسم داكن مرفوع بإطار واضح ونقاط بيضاء بارزة -->
+    <color name="dice_surface">#252D3C</color>
+    <color name="dice_border">#4B5973</color>
+    <color name="dice_shadow">#4D000000</color>
+    <color name="dice_pip">#F4F6FA</color>
+    <color name="dice_pip_accent">#FF6B5B</color>
+
+    <!-- ألوان الزر الرئيسي مع تباين ممتاز على الخلفية الداكنة -->
+    <color name="button_background">#E05242</color>
+    <color name="button_ripple">#40FFFFFF</color>
+    <color name="button_text">#FFFFFF</color>
+
+    <!-- ألوان النصوص والعناصر الثانوية -->
+    <color name="title_text">#F4F6FA</color>
+    <color name="subtitle_text">#A6B0C2</color>
+    <color name="result_badge_background">#1F2633</color>
+    <color name="result_badge_text">#F4F6FA</color>
+</resources>

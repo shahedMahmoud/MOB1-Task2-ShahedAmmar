@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- زر دائري للأيقونات في الشريط العلوي مع تأثير اللمس -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/color_primary_container">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/color_surface" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/color_divider" />
+        </shape>
+    </item>
+</ripple>

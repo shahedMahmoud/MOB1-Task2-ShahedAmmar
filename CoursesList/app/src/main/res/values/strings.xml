@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Courses List App</string>
+    <string name="header_subtitle">مساقاتي الدراسية • الفصل الحالي</string>
+    <string name="toggle_theme_desc">تبديل الوضع المضيء والمظلم</string>
+    <string name="summary_courses_format">%1$d مساقات</string>
+    <string name="summary_lessons_format">%1$d درساً متاحاً</string>
+    <string name="lessons_count_format">%1$d درساً</string>
+    <string name="course_image_desc">صورة مساق %1$s</string>
+    <string name="course_icon_desc">أيقونة عدد الدروس</string>
+    <string name="dialog_close">حسناً</string>
+    <string name="dialog_details_format">رمز المساق: %1$s\nعدد الدروس: %2$d درساً\n\n%3$s</string>
+    <string name="theme_switched_dark">تم التبديل إلى الوضع المظلم</string>
+    <string name="theme_switched_light">تم التبديل إلى الوضع المضيء</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ثيم الوضع المظلم (Dark Mode) يُطبق تلقائياً عند تفعيل الوضع الليلي -->
+    <style name="Theme.DiceRoller" parent="android:Theme.Material.NoActionBar">
+        <!-- خلفية النافذة الأساسية الداكنة -->
+        <item name="android:windowBackground">@color/screen_background</item>
+        <item name="android:colorBackground">@color/screen_background</item>
+        <!-- أيقونات شريط الحالة فاتحة لتناسب الخلفية الداكنة -->
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- لون أساسي للنظام (التركيز والتفاعل) -->
+        <item name="android:colorAccent">@color/button_background</item>
+    </style>
+</resources>

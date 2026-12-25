@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Affirmations App</string>
+    <string name="header_subtitle">عبارات تحفيزية يومية لطالب جامعي</string>
+    <string name="header_count_format">%1$d عبارات</string>
+    <string name="toggle_theme_desc">تبديل الوضع المضيء والمظلم</string>
+    <string name="mode_switched_dark">تم تفعيل الوضع المظلم</string>
+    <string name="mode_switched_light">تم تفعيل الوضع المضيء</string>
+    <string name="affirmation_image_desc">صورة توضيحية للعبارة التحفيزية</string>
+    <string name="card_number_format">%1$02d / %2$02d</string>
+
+    <!-- فئات العبارات التحفيزية -->
+    <string name="cat_focus">تركيز</string>
+    <string name="cat_growth">تطور</string>
+    <string name="cat_calm">هدوء</string>
+    <string name="cat_confidence">ثقة</string>
+    <string name="cat_perseverance">إصرار</string>
+
+    <!-- العبارات التحفيزية (10 عبارات مناسبة لطلاب الجامعة) -->
+    <string name="affirmation_1">كل صفحة تذاكرها اليوم تقربك خطوة حقيقية نحو حلمك.</string>
+    <string name="affirmation_2">أمتلك القدرة على التعلم، التطور، وتجاوز أصعب التحديات الدراسية.</string>
+    <string name="affirmation_3">التقدم الصغير والمستمر يصنع فرقاً كبيراً مع نهاية الفصل الدراسي.</string>
+    <string name="affirmation_4">الخطأ جزء طبيعي من رحلة الفهم؛ أتعلم منه وأعود أقوى.</string>
+    <string name="affirmation_5">أمنح نفسي الهدوء الكافي، وعقلي يستوعب المعلومات بصفاء وتركيز.</string>
+    <string name="affirmation_6">انضباطي اليوم هو الهدية التي سأشكر نفسي عليها يوم التخرج.</string>
+    <string name="affirmation_7">لا أقارن رحلتي بغيري؛ لكل طالب وتيرته الخاصة نحو النجاح.</string>
+    <string name="affirmation_8">استراحتي القصيرة تجدد طاقتي وتجعل مذاكرتي أكثر ذكاءً وإنتاجية.</string>
+    <string name="affirmation_9">أنا فخور بكل محاولة أبذلها حتى لو لم تظهر نتائجها فوراً.</string>
+    <string name="affirmation_10">كل صباح جامعي جديد يحمل فرصة لبداية أوضح وإنجاز أجمل.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lemonade App</string>
+
+    <!-- نصوص المراحل الأربع -->
+    <string name="step_pick">اضغط على الشجرة لقطف ليمونة</string>
+    <string name="step_squeeze">اضغط على الليمونة لعصرها</string>
+    <string name="step_drink">اضغط على الكوب لشرب العصير</string>
+    <string name="step_restart">اضغط على الكوب الفارغ للبدء من جديد</string>
+
+    <!-- وصف الصور لقارئ الشاشة (Accessibility) -->
+    <string name="desc_lemon_tree">شجرة ليمون جاهزة للقطف</string>
+    <string name="desc_lemon_squeeze">ليمونة جاهزة للعصر</string>
+    <string name="desc_lemon_drink">كوب عصير ليمون بارد</string>
+    <string name="desc_lemon_restart">كوب عصير فارغ للبدء من جديد</string>
+
+    <!-- شارات توضيحية للمرحلة -->
+    <string name="badge_stage">المرحلة %1$d من 4</string>
+    <string name="badge_squeeze_left">اضغط %1$d مرة متبقية</string>
+</resources>

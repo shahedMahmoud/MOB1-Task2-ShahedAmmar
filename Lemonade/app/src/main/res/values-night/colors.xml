@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان الوضع المظلم (Dark Mode) -->
+    <color name="bg_screen">#141610</color>
+    <color name="bg_header">#252A1B</color>
+    <color name="bg_card">#FFF4C2</color>
+    <color name="stroke_card">#F4D03F</color>
+    <color name="badge_bg">#252A1B</color>
+    <color name="text_primary">#F7F3DE</color>
+    <color name="text_secondary">#D4CDAA</color>
+    <color name="text_on_header">#FFE45E</color>
+    <color name="ripple_color">#44FFE45E</color>
+    <color name="status_bar">#252A1B</color>
+</resources>
